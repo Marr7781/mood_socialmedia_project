@@ -8,6 +8,7 @@ Mood is a social media app that connects user and let them interact with each ot
 4. Follow other user
 5. Change avatar
 
-Mood is being build using React and Tailwindcss as it front end, also ExpressJS for back-end, and MongoDB to store the user data.
+Mood is being build using React and Tailwindcss as it front end, ExpressJS for back-end, and MongoDB to store the user data.
+Also, Mood is designed using Figma.
 
 Build for public, mainly for developer interest on learning to code.
