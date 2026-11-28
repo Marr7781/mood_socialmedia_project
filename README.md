@@ -1,8 +1,13 @@
-# React + Vite
+This is Mood,
+Build in 2023, moved to github in 2025.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Mood is a social media app that connects user and let them interact with each other, it embrace the regular social media feature, such as:
+1. Sign In and Login
+2. Posting a tweets
+3. Like & comment a tweet
+4. Follow other user
+5. Change avatar
 
-Currently, two official plugins are available:
+Mood is being build using React and Tailwindcss as it front end, also ExpressJS for back-end, and MongoDB to store the user data.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Build for public, mainly for developer interest on learning to code.
